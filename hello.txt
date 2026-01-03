@@ -1,0 +1,234 @@
+<div data-testid="embd-95CA90b" class="document doc-root doc-finalize fontsize fontface vmargins hmargins pgsz-a4 pagesize skn-mlv4 MLV4 MUK sdcl-B41C2E texp-none pict-pcpf-purl " docskinwidth="595"><div data-testid="embd-92LqKqF0" id="CONTAINER_PARENT_0" class="top-section"><div data-testid="embd-92PDkR60" id="CONTAINER_0" class="left-box"><div data-testid="embd-94h2gQ2" data-react-beautiful-dnd-draggable="2" class="sortable-item section-container SortableItem-sibling  data-PICT"><div data-testid="embd-94w3bZE" class="document-tool sec-tool" id="editIcons" style="right: -32px;"></div><div data-testid="embd-88MByq6-PICT" id="SECTION_PICTaa507f40-ca95-4750-926f-d068f3ad395d" class="section notdraggable pict-sec SECTION_PICT firstsection" data-section-cd="PICT"><div data-testid="embd-88uQIHR-PICT" class="doc-item"><div data-testid="embd-88aw0Ce-PICT" class=""><div data-testid="embd-654vWVD6" class=""><div data-testid="embd-79HRa2m-b47ebade-8949-4558-b6ee-bf5b18f5c603" id="PARAGRAPH_PICT_b47ebade-8949-4558-b6ee-bf5b18f5c603" class="paragraph PARAGRAPH_PICT firstparagraph placeholder-text"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="prfl-pic">
+                            <div class="field" id="FIELD_PURL"><img data-testid="{`embd-78pIea6`}" class="chk" src="https://assets.myperfectcv.co.uk/blobimages/muk/builder/images/NoImage.jpg" alt="Smiley face"> <a data-testid="{`embd-781qcXk`}" href="javascript:;" class="ds-btn ds-btn-primary ds-btn-sm btn btn-primary btn-prfl-edit" title="Edit Photo">Edit Photo</a></div>
+                        </div>
+                        <div class="monogram">
+                            <div class="svg-box">
+                                <div class="name-wrap">
+                                <div class="initial-name">            
+                                    <span id="SUBSTR_FNAM">C</span><span id="SUBSTR_LNAM">J</span><span id="SUBSTR_FOLN" style="letter-spacing:2px;">C</span>
+                                </div>
+                            </div>
+                            </div>
+                        </div>                    
+                    </div></div></div></div></div></div></div><div data-testid="embd-94h2gQ2" data-react-beautiful-dnd-draggable="2" class="sortable-item section-container SortableItem-sibling  data-CNTC"><div data-testid="embd-94w3bZE" class="document-tool sec-tool" id="editIcons" style="right: -32px;"></div><div data-testid="embd-88MByq6-CNTC" id="SECTION_CNTC0da5a2b8-053e-47a2-b9ad-5b2f842f9500" class="section cntc-section notdraggable SECTION_CNTC" data-section-cd="CNTC"><div data-testid="embd-88uQIHR-CNTC" class="doc-item"><div data-testid="embd-88aw0Ce-CNTC" class=""><div data-testid="embd-654vWVD6" class=""><div data-testid="embd-79HRa2m-3a5e875b-b6f2-41dc-9b34-0549d69acbcc" id="PARAGRAPH_CNTC_3a5e875b-b6f2-41dc-9b34-0549d69acbcc" class="paragraph paragraph-fieldgroup PARAGRAPH_CNTC firstparagraph"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="address fieldgroup fieldgroup-0">                             
+                            <div dependency="HPHN|CPHN" class="fielditem fielditem-cphn mb-10">
+                                <div class="home-phone" dependency="HPHN">
+                                    <span class="xslt_static_change txt-bold label-cntc">H. </span>
+                                <span id="FIELD_HPHN">08168298739</span>
+                                </div>
+                                
+                            </div>                       
+                                <div dependency="EMAI" class="fielditem fielditem-emai mb-10"><span id="FIELD_EMAI">Uglow98a@Gmail.com</span></div> 
+                            <div dependency="ADDR" class="fielditem fielditem-addr mb-10">   
+                                <span id="FIELD_ADDR">Onitsha, Onitsha LGA, Onitsha, Niger State, 431102</span>
+                            </div>
+                            
+                                                                                
+                                                            
+                            
+                            
+                             
+                            
+                                                                                                                                                                              
+                            
+                            
+                            
+                            
+                                                                                                       
+                        </div>
+                    </div></div></div></div></div></div></div><div data-testid="embd-94h2gQ2" data-react-beautiful-dnd-draggable="2" class="sortable-item section-container SortableItem-sibling  data-HILT"><div data-testid="embd-94w3bZE" class="document-tool sec-tool" id="editIcons" style="right: -32px;"></div><div data-testid="embd-88MByq6-HILT" id="SECTION_HILT9d094044-4aa5-407f-917b-c62b631e91cd" class="section SECTION_HILT has-title" data-section-cd="HILT"><div data-testid="embd-88uQIHR-HILT" class="doc-item"><div data-testid="embd-88ciQTv" class="heading"><div data-testid="embd-88NTvWF" class="sectiontitle" id="SECTIONNAME_HILT">Skills<span data-testid="embd-88kl0Xw-text_1tUe18" title="Rename Skills " class="ds-link ds-link-default rename-section text-rename"></span></div></div><div data-testid="embd-88aw0Ce-HILT" class=""><div data-testid="embd-654vWVD6" class=""><div data-testid="embd-79HRa2m-09428990-7f2f-d824-2cfa-de830602c346" id="PARAGRAPH_HILT_09428990-7f2f-d824-2cfa-de830602c346" class="paragraph PARAGRAPH_HILT firstparagraph"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="singlecolumn maincolumn">
+                            <div class="skill">
+                                <span class="paddedline" id="FIELD_SKC1"><strong>Skills</strong>
+<ul>
+  <li><strong>Administrative &amp; Office Management</strong></li>
+  <li><strong>Microsoft Word (2016–2017) – Proficient</strong></li>
+  <li><strong>Document Preparation &amp; Formatting</strong></li>
+  <li><strong>Budgeting &amp; Basic Financial Tracking</strong></li>
+  <li><strong>Scheduling &amp; Appointment Coordination</strong></li>
+</ul></span>
+                                <span class="paddedline" id="FIELD_SKC2"><ul>
+  <li><strong>Professional Communication (Written &amp; Verbal)</strong></li>
+  <li><strong>Interpersonal &amp; Relationship-Building Skills</strong></li>
+  <li><strong>Customer &amp; Stakeholder Engagement</strong></li>
+  <li><strong>Organizational &amp; Time Management Skills</strong></li>
+  <li><strong>Team Coordination &amp; Support</strong></li>
+</ul></span>
+							</div>                            
+                        </div>
+                    </div></div></div></div></div></div></div><div data-testid="embd-94h2gQ2" data-react-beautiful-dnd-draggable="2" class="sortable-item section-container SortableItem-sibling  data-EDUC"><div data-testid="embd-94w3bZE" class="document-tool sec-tool" id="editIcons" style="right: -32px;"></div><div data-testid="embd-88MByq6-EDUC" id="SECTION_EDUCf13f003f-c48b-4765-b602-b7cee2b4ad7a" class="section edu-sec SECTION_EDUC multi-para has-title" data-section-cd="EDUC"><div data-testid="embd-88uQIHR-EDUC" class="doc-item"><div data-testid="embd-88ciQTv" class="heading"><div data-testid="embd-88NTvWF" class="sectiontitle" id="SECTIONNAME_EDUC">Education<span data-testid="embd-88kl0Xw-text_1tUe18" title="Rename Education " class="ds-link ds-link-default rename-section text-rename"></span></div></div><div data-testid="embd-88aw0Ce-EDUC" class=""><div data-testid="embd-87S8HNif13f003f-c48b-4765-b602-b7cee2b4ad7a" id="CONTAINER_f13f003f-c48b-4765-b602-b7cee2b4ad7a" class="sortableInner"><div data-testid="embd-87je894-EDUC" data-react-beautiful-dnd-draggable="2" class="sortable-item paragraph-container SortableItem-sibling"><button data-testid="embd-87gfxIF-EDUC" type="button" tabindex="0" data-react-beautiful-dnd-drag-handle="2" aria-roledescription="Draggable item. Press space bar to lift" draggable="false" class="btn-icon-tertiary btn-icon-move d-none"></button><div data-testid="embd-79HRa2m-5b66f020-fd14-6c10-4c56-aceb1be3a222" id="PARAGRAPH_EDUC_5b66f020-fd14-6c10-4c56-aceb1be3a222" class="paragraph PARAGRAPH_EDUC firstparagraph"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="singlecolumn">
+                            <span class="paddedline school" dependency="SCHO">
+                                <span id="FIELD_SCHO">Learning field International Academy</span>
+                            </span>
+                            <span class="paddedline school-place" dependency="SCIT|SSTA|SCNT">
+                                <span id="FIELD_SCIT">Jos, Plateau State</span>
+                                <span id="FIELD_SSTA"></span><span class="joblocation jobcountry" id="FIELD_SCNT"></span></span>
+                            <span class="disp-blk school-date" dependency="GRYR|GRST|GRED|GRIP">
+                                <span class="xslt_static_change displayNoneThisField">Expected in </span>
+                                <span id="FIELD_GRYR" format="%b %Y"></span>
+                                <span id="FIELD_GRST" format="%b %Y">Jan 2011</span><span dependency="GRST+GRED"> - </span><span id="FIELD_GRED" format="%b %Y">Sep 2016</span>
+                                <span dependency="GRED|GRST"></span>
+                                <span id="FIELD_GRIP"></span>
+                            </span>
+                            <span class="paddedline degree" dependency="DGRE|STUY|GRPA|GRHN">
+                                <span id="FIELD_DGRE">A-Levels</span><span dependency="DGRE+STUY|GRHN"><span class="beforecolonspace"> </span>: </span>
+                                <span id="FIELD_STUY">social sciences</span>
+                                <span dependency="STUY"><span dependency="GRHN"> - </span></span><span id="FIELD_GRHN">WAEC CERTIFICATE, CERIFICATE OF PREFECTSHIP</span>
+                                <span id="FIELD_GRPA"></span>
+                            </span>
+                            
+                            <span id="FIELD_FRFM"></span>
+                        </div>
+                    </div></div></div><div data-testid="embd-87je894-EDUC" data-react-beautiful-dnd-draggable="2" class="sortable-item paragraph-container SortableItem-sibling"><button data-testid="embd-87gfxIF-EDUC" type="button" tabindex="0" data-react-beautiful-dnd-drag-handle="2" aria-roledescription="Draggable item. Press space bar to lift" draggable="false" class="btn-icon-tertiary btn-icon-move d-none"></button><div data-testid="embd-79HRa2m-5158ffee-8567-e1d3-5b97-81ac50c03f7e" id="PARAGRAPH_EDUC_5158ffee-8567-e1d3-5b97-81ac50c03f7e" class="paragraph PARAGRAPH_EDUC"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="singlecolumn">
+                            <span class="paddedline school" dependency="SCHO">
+                                <span id="FIELD_SCHO">University of Jos</span>
+                            </span>
+                            <span class="paddedline school-place" dependency="SCIT|SSTA|SCNT">
+                                <span id="FIELD_SCIT">Jos, Plateau State</span>
+                                <span id="FIELD_SSTA"></span><span class="joblocation jobcountry" id="FIELD_SCNT"></span></span>
+                            <span class="disp-blk school-date" dependency="GRYR|GRST|GRED|GRIP">
+                                <span class="xslt_static_change displayNoneThisField">Expected in </span>
+                                <span id="FIELD_GRYR" format="%b %Y"></span>
+                                <span id="FIELD_GRST" format="%b %Y">Jan 2017</span><span dependency="GRST+GRED"> - </span><span id="FIELD_GRED" format="%b %Y">Aug 2021</span>
+                                <span dependency="GRED|GRST"></span>
+                                <span id="FIELD_GRIP"></span>
+                            </span>
+                            <span class="paddedline degree" dependency="DGRE|STUY|GRPA|GRHN">
+                                <span id="FIELD_DGRE">Bachelor of Business Administration</span><span dependency="DGRE+STUY|GRHN"><span class="beforecolonspace"> </span>: </span>
+                                <span id="FIELD_STUY">business administration</span>
+                                <span dependency="STUY"><span dependency="GRHN"> - </span></span><span id="FIELD_GRHN">BSC CERTIFICATE</span>
+                                <span id="FIELD_GRPA"></span>
+                            </span>
+                            
+                            <span id="FIELD_FRFM"></span>
+                        </div>
+                    </div></div></div></div></div></div></div></div></div><div data-testid="embd-92PDkR61" id="CONTAINER_1" class="right-box"><div data-testid="embd-94h2gQ2" data-react-beautiful-dnd-draggable="2" class="sortable-item section-container SortableItem-sibling  data-NAME"><div data-testid="embd-94w3bZE" class="document-tool sec-tool" id="editIcons" style="right: -32px;"></div><div data-testid="embd-88MByq6-NAME" id="SECTION_NAMEd4616d67-8c9b-4b22-8478-035b5eaccc44" class="section notdraggable name-sec SECTION_NAME firstsection" data-section-cd="NAME"><div data-testid="embd-88uQIHR-NAME" class="doc-item"><div data-testid="embd-88aw0Ce-NAME" class=""><div data-testid="embd-654vWVD6" class=""><div data-testid="embd-79HRa2m-49d6bde5-5ff3-49a1-8c99-c0cc4048f176" id="PARAGRAPH_NAME_49d6bde5-5ff3-49a1-8c99-c0cc4048f176" class="paragraph PARAGRAPH_NAME firstparagraph"><div data-testid="embd-78blCsH">
+                        <div class="name">
+                            <span id="FIELD_FNAM">GLORY</span>
+                            <span id="FIELD_LNAM">AGBAI </span>
+                        </div>
+                        <svg class="top-circle" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205px" height="127px" viewBox="0 0 205 127" version="1.1">
+                            <title>Ellipse 390</title>
+                            <g id="Page-11---Final---1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.189506993">
+                                <g class="color-svg" id="Artboard-–-65" transform="translate(-121.000000, 0.000000)" fill="#F98C79" fill-rule="nonzero">
+                                    <circle id="Ellipse-390" cx="223.5" cy="24.5" r="102.5"></circle>
+                                </g>
+                            </g>
+                        </svg>
+                        <svg class="top-circle-small" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="72px" height="38px" viewBox="0 0 72 38" version="1.1">
+                            <title>Ellipse 381</title>
+                            <g id="Page-11---Final---1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.0615025014">
+                                <g class="color-svg" id="Artboard-–-65" transform="translate(-360.000000, 0.000000)" fill="#F98C79" fill-rule="nonzero">
+                                    <circle id="Ellipse-381" cx="396" cy="2" r="36"></circle>
+                                </g>
+                            </g>
+                        </svg>
+						
+                    </div></div></div></div></div></div></div><div data-testid="embd-94h2gQ2" data-react-beautiful-dnd-draggable="2" class="sortable-item section-container SortableItem-sibling  data-SUMM"><div data-testid="embd-94w3bZE" class="document-tool sec-tool" id="editIcons" style="right: -32px;"></div><div data-testid="embd-88MByq6-SUMM" id="SECTION_SUMM9c14752e-646a-4609-ac40-797638959d27" class="section summary notdraggable SECTION_SUMM" data-section-cd="SUMM"><div data-testid="embd-88uQIHR-SUMM" class="doc-item"><div data-testid="embd-88aw0Ce-SUMM" class=""><div data-testid="embd-654vWVD6" class=""><div data-testid="embd-79HRa2m-b6019109-b99d-ed56-cc4f-b20e507b43e5" id="PARAGRAPH_SUMM_b6019109-b99d-ed56-cc4f-b20e507b43e5" class="paragraph cmnsize PARAGRAPH_SUMM firstparagraph"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="singlecolumn" id="FIELD_FRFM"><p>Detail-oriented professional with expertise in administrative and office management, proficient in Microsoft Word and skilled in document preparation, formatting, budgeting, and financial tracking. Demonstrates exceptional organisational and time management abilities, with a proven track record of scheduling, appointment coordination, and team support. Adept at professional communication, relationship-building, and customer engagement to ensure seamless operations and stakeholder satisfaction. Committed to leveraging strong interpersonal skills to contribute effectively to team success and organisational goals.</p></div>
+                    </div></div></div></div></div></div></div><div data-testid="embd-94h2gQ2" data-react-beautiful-dnd-draggable="2" class="sortable-item section-container SortableItem-sibling  data-EXPR"><div data-testid="embd-94w3bZE" class="document-tool sec-tool" id="editIcons" style="right: -32px;"></div><div data-testid="embd-88MByq6-EXPR" id="SECTION_EXPR63a22008-a2d8-4f45-b7d9-96aa446aa122" class="section notdraggable experience SECTION_EXPR multi-para has-title" data-section-cd="EXPR"><div data-testid="embd-88uQIHR-EXPR" class="doc-item"><div data-testid="embd-88ciQTv" class="heading"><div data-testid="embd-88NTvWF" class="sectiontitle" id="SECTIONNAME_EXPR">Work history<span data-testid="embd-88kl0Xw-text_1tUe18" title="Rename Work history " class="ds-link ds-link-default rename-section text-rename"></span></div></div><div data-testid="embd-88aw0Ce-EXPR" class=""><div data-testid="embd-87S8HNi63a22008-a2d8-4f45-b7d9-96aa446aa122" id="CONTAINER_63a22008-a2d8-4f45-b7d9-96aa446aa122" class="sortableInner"><div data-testid="embd-87je894-EXPR" data-react-beautiful-dnd-draggable="2" class="sortable-item paragraph-container SortableItem-sibling"><button data-testid="embd-87gfxIF-EXPR" type="button" tabindex="0" data-react-beautiful-dnd-drag-handle="2" aria-roledescription="Draggable item. Press space bar to lift" draggable="false" class="btn-icon-tertiary btn-icon-move d-none"></button><div data-testid="embd-79HRa2m-38e9f439-605d-277e-b084-af734c2103e6" id="PARAGRAPH_EXPR_38e9f439-605d-277e-b084-af734c2103e6" class="paragraph PARAGRAPH_EXPR firstparagraph"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="singlecolumn">
+                            <div class="paddedline" dependency="JTIT|COMP|JCIT|JSTA|JCNT|JCTR|JLOC|JSTD|EDDT"> 
+                                <span class="dflex">
+                                    <span>
+                                        <span class="jobtitle txt-bold disp-blk" id="FIELD_JTIT">Secretary</span>                                    
+                                    </span>
+                                    
+                                </span>                               
+                                <div class="job-position">
+                                    <div class="job-details">
+                                        <span id="FIELD_COMP">Community Development Service(CDS)</span>
+                                    <span dependency="COMP"><span dependency="JCIT|JSTA|JCNT"> | </span></span><span id="FIELD_JCIT">Asaba</span><span dependency="JCIT+JSTA|JCNT">, </span><span id="FIELD_JSTA">Delta</span><span id="FIELD_JCNT"></span><span dependency="COMP|JCIT|JSTA|JCNT"></span><span id="FIELD_JLOC"></span><span id="FIELD_JCTR"></span>
+                                    </div>
+                                   <div class="job-date"><span class="" id="FIELD_JSTD" format="%b %Y">Nov 2025</span><span dependency="JSTD+EDDT"> - </span><span id="FIELD_EDDT" format="%b %Y">Nov 2025</span></div>
+                                </div>
+                            </div>
+                            <span id="FIELD_JDES"><ul>
+  <li>Assisted in HR duties, resulting in streamlined hiring processes.</li>
+  <li>Facilitated efficient communication by managing correspondence via post and email.</li>
+  <li>Performed data entry tasks; ensured accurate record keeping within the company database.</li>
+  <li>Managed stock of office supplies, eliminating unnecessary expenditure.</li>
+  <li>Organised business travel arrangements, ensuring smooth operations for all staff involved.</li>
+  <li>Handled customer inquiries effectively; increased customer satisfaction rates.</li>
+  <li>Provided administrative support for projects; project completion rates improved significantly as a result.</li>
+</ul></span>
+                        </div>
+                    </div></div></div><div data-testid="embd-87je894-EXPR" data-react-beautiful-dnd-draggable="2" class="sortable-item paragraph-container SortableItem-sibling"><button data-testid="embd-87gfxIF-EXPR" type="button" tabindex="0" data-react-beautiful-dnd-drag-handle="2" aria-roledescription="Draggable item. Press space bar to lift" draggable="false" class="btn-icon-tertiary btn-icon-move d-none"></button><div data-testid="embd-79HRa2m-7d10a056-3f05-7433-533e-44c603f27193" id="PARAGRAPH_EXPR_7d10a056-3f05-7433-533e-44c603f27193" class="paragraph PARAGRAPH_EXPR"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="singlecolumn">
+                            <div class="paddedline" dependency="JTIT|COMP|JCIT|JSTA|JCNT|JCTR|JLOC|JSTD|EDDT"> 
+                                <span class="dflex">
+                                    <span>
+                                        <span class="jobtitle txt-bold disp-blk" id="FIELD_JTIT">Teacher</span>                                    
+                                    </span>
+                                    
+                                </span>                               
+                                <div class="job-position">
+                                    <div class="job-details">
+                                        <span id="FIELD_COMP">Bulu-Angiama Secondary School</span>
+                                    <span dependency="COMP"><span dependency="JCIT|JSTA|JCNT"> | </span></span><span id="FIELD_JCIT">Asaba</span><span dependency="JCIT+JSTA|JCNT">, </span><span id="FIELD_JSTA">Delta</span><span id="FIELD_JCNT"></span><span dependency="COMP|JCIT|JSTA|JCNT"></span><span id="FIELD_JLOC"></span><span id="FIELD_JCTR"></span>
+                                    </div>
+                                   <div class="job-date"><span class="" id="FIELD_JSTD" format="%b %Y">Nov 2024</span><span dependency="JSTD+EDDT"> - </span><span id="FIELD_EDDT" format="%b %Y">Nov 2025</span></div>
+                                </div>
+                            </div>
+                            <span id="FIELD_JDES"><ul>
+  <li>Adhered strictly to syllabus guidelines whilst teaching various subjects across different grade levels.</li>
+  <li>Collaborated with special education professionals to cater for needs of differently-abled pupils in regular classrooms.</li>
+  <li>Attended professional development sessions to stay updated with latest teaching methodologies.</li>
+  <li>Tailored homework assignments according to individual student ability level, increased understanding of complex concepts.</li>
+  <li>Assessed student progress, provided constructive feedback for improvement.</li>
+  <li>Led after-school clubs, facilitated students' participation in extracurricular activities.</li>
+  <li>Adjusted teaching methods according to individual student's needs, ensured inclusive learning environment.</li>
+  <li>Integrated technology into lessons to make subjects more appealing to today's tech-savvy students.</li>
+  <li>Prepared stimulating classroom displays, encouraged student creativity and interest in subject matter.</li>
+  <li>Took part in parent-teacher meetings discussing pupil progress and potential areas for improvement.</li>
+  <li>I was given the BEST TEACHER OF THE TERM award</li>
+  <li>Communicated regularly with parents about their children's performance and behaviour at school.</li>
+  <li>Worked closely with colleagues for implementing cross-curricular projects that engaged students in comprehensive learning experiences.</li>
+</ul></span>
+                        </div>
+                    </div></div></div><div data-testid="embd-87je894-EXPR" data-react-beautiful-dnd-draggable="2" class="sortable-item paragraph-container SortableItem-sibling"><button data-testid="embd-87gfxIF-EXPR" type="button" tabindex="0" data-react-beautiful-dnd-drag-handle="2" aria-roledescription="Draggable item. Press space bar to lift" draggable="false" class="btn-icon-tertiary btn-icon-move d-none"></button><div data-testid="embd-79HRa2m-2331b5a5-13fb-5092-c086-32cd506a6fdf" id="PARAGRAPH_EXPR_2331b5a5-13fb-5092-c086-32cd506a6fdf" class="paragraph PARAGRAPH_EXPR"><div data-testid="embd-78FzR29" class="clearfix doc-item">
+                        <div class="singlecolumn">
+                            <div class="paddedline" dependency="JTIT|COMP|JCIT|JSTA|JCNT|JCTR|JLOC|JSTD|EDDT"> 
+                                <span class="dflex">
+                                    <span>
+                                        <span class="jobtitle txt-bold disp-blk" id="FIELD_JTIT">Secretary</span>                                    
+                                    </span>
+                                    
+                                </span>                               
+                                <div class="job-position">
+                                    <div class="job-details">
+                                        <span id="FIELD_COMP">Exuberant Praise (Non Governmental Organization)</span>
+                                    <span dependency="COMP"><span dependency="JCIT|JSTA|JCNT"> | </span></span><span id="FIELD_JCIT">Jos</span><span dependency="JCIT+JSTA|JCNT">, </span><span id="FIELD_JSTA">Plateau State</span><span id="FIELD_JCNT"></span><span dependency="COMP|JCIT|JSTA|JCNT"></span><span id="FIELD_JLOC"></span><span id="FIELD_JCTR"></span>
+                                    </div>
+                                   <div class="job-date"><span class="" id="FIELD_JSTD" format="%b %Y">Jan 2020</span><span dependency="JSTD+EDDT"> - </span><span id="FIELD_EDDT" format="%b %Y">Mar 2023</span></div>
+                                </div>
+                            </div>
+                            <span id="FIELD_JDES"><p>Served as the Secretary at Exuberant Praise, a faith-based non-governmental organization focused on community outreach and social impact. Played a key administrative and financial coordination role, ensuring smooth day-to-day operations and effective communication with internal and external stakeholders.</p>
+<p><strong>Key Responsibilities &amp; Achievements:</strong></p>
+<ul>
+  <li>Managed administrative operations, including scheduling meetings, booking appointments, and maintaining organizational records.</li>
+  <li>Oversaw financial coordination tasks such as budgeting, expense tracking, and ensuring proper management of organizational funds.</li>
+  <li>Communicated professionally with sponsors and partners, providing updates and supporting fundraising activities.</li>
+  <li>Assisted in planning and coordinating outreach programs and organizational activities.</li>
+  <li>Supervised in-house operations to ensure efficient workflow and compliance with organizational goals.</li>
+  <li>Supported leadership by organizing correspondence, preparing reports, and maintaining accountability across departments.</li>
+</ul>
+<p><br></p>
+<p><strong>Skills Demonstrated:</strong></p>
+<ul>
+  <li>Administrative Management</li>
+  <li>Budgeting &amp; Financial Coordination</li>
+  <li>Stakeholder &amp; Sponsor Communication</li>
+  <li>Organizational &amp; Time Management</li>
+  <li>Team Support &amp; Coordination</li>
+</ul></span>
+                        </div>
+                    </div></div></div></div></div></div></div></div></div></div><div data-testid="embd-92LqKqF1" id="CONTAINER_PARENT_1" class="sign-container-parent"><div data-testid="embd-92PDkR62" id="CONTAINER_2" class="sign-container-data"></div></div></div>
+
+
+
+                    
